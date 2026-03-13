@@ -1,0 +1,20 @@
+{
+    "keywords": [
+        "basic program",
+        "hello world",
+        "example code",
+        "example program",
+        "c",
+        "cpp",
+        "java",
+        "python",
+        "javascript"
+    ],
+    "responses": [
+        "The basic 'Hello World' program in Python is extremely simple: \n\n```python\nprint(\"Hello, World!\")\n```",
+        "In JavaScript, you can print to the console like this: \n\n```javascript\nconsole.log(\"Hello, World!\");\n```",
+        "A standard 'Hello World' in C requires including the standard I/O library: \n\n```c\n#include <stdio.h>\n\nint main() {\n    printf(\"Hello, World!\\n\");\n    return 0;\n}\n```",
+        "In C++, we use the iostream library: \n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"Hello, World!\" << std::endl;\n    return 0;\n}\n```",
+        "Java is object-oriented, so 'Hello World' must be inside a class: \n\n```java\npublic class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}\n```"
+    ]
+}

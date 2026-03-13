@@ -1,0 +1,87 @@
+## Introduction to Closures
+Definition: A core concept in javascript focusing on the fundamentals of Closures.
+Explanation: Understanding introduction to closures is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to Closures.
+Example: Consider standard workflows where closures directly impacts performance.
+Summary: Closures represents a key pillar in the study of javascript.
+History: The evolution of closures spans decades of research.
+Future: Advanced models of closures hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in closures implementations.
+Best Practices: Always refer to standard documentation when working with closures.
+
+## Introduction to Promises
+Definition: A core concept in javascript focusing on the fundamentals of Promises.
+Explanation: Understanding introduction to promises is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to Promises.
+Example: Consider standard workflows where promises directly impacts performance.
+Summary: Promises represents a key pillar in the study of javascript.
+History: The evolution of promises spans decades of research.
+Future: Advanced models of promises hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in promises implementations.
+Best Practices: Always refer to standard documentation when working with promises.
+
+## Introduction to Event Loop
+Definition: A core concept in javascript focusing on the fundamentals of Event Loop.
+Explanation: Understanding introduction to event loop is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to Event Loop.
+Example: Consider standard workflows where event loop directly impacts performance.
+Summary: Event Loop represents a key pillar in the study of javascript.
+History: The evolution of event loop spans decades of research.
+Future: Advanced models of event loop hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in event loop implementations.
+Best Practices: Always refer to standard documentation when working with event loop.
+
+## Introduction to Prototypal Inheritance
+Definition: A core concept in javascript focusing on the fundamentals of Prototypal Inheritance.
+Explanation: Understanding introduction to prototypal inheritance is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to Prototypal Inheritance.
+Example: Consider standard workflows where prototypal inheritance directly impacts performance.
+Summary: Prototypal Inheritance represents a key pillar in the study of javascript.
+History: The evolution of prototypal inheritance spans decades of research.
+Future: Advanced models of prototypal inheritance hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in prototypal inheritance implementations.
+Best Practices: Always refer to standard documentation when working with prototypal inheritance.
+
+## Introduction to Hoisting
+Definition: A core concept in javascript focusing on the fundamentals of Hoisting.
+Explanation: Understanding introduction to hoisting is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to Hoisting.
+Example: Consider standard workflows where hoisting directly impacts performance.
+Summary: Hoisting represents a key pillar in the study of javascript.
+History: The evolution of hoisting spans decades of research.
+Future: Advanced models of hoisting hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in hoisting implementations.
+Best Practices: Always refer to standard documentation when working with hoisting.
+
+## Introduction to ES6 Modules
+Definition: A core concept in javascript focusing on the fundamentals of ES6 Modules.
+Explanation: Understanding introduction to es6 modules is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to ES6 Modules.
+Example: Consider standard workflows where es6 modules directly impacts performance.
+Summary: ES6 Modules represents a key pillar in the study of javascript.
+History: The evolution of es6 modules spans decades of research.
+Future: Advanced models of es6 modules hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in es6 modules implementations.
+Best Practices: Always refer to standard documentation when working with es6 modules.
+
+## Introduction to Arrow Functions
+Definition: A core concept in javascript focusing on the fundamentals of Arrow Functions.
+Explanation: Understanding introduction to arrow functions is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to Arrow Functions.
+Example: Consider standard workflows where arrow functions directly impacts performance.
+Summary: Arrow Functions represents a key pillar in the study of javascript.
+History: The evolution of arrow functions spans decades of research.
+Future: Advanced models of arrow functions hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in arrow functions implementations.
+Best Practices: Always refer to standard documentation when working with arrow functions.
+
+## Introduction to DOM
+Definition: A core concept in javascript focusing on the fundamentals of DOM.
+Explanation: Understanding introduction to dom is crucial for mastering javascript principles.
+Application: Used broadly across the industry to solve complex problems related to DOM.
+Example: Consider standard workflows where dom directly impacts performance.
+Summary: DOM represents a key pillar in the study of javascript.
+History: The evolution of dom spans decades of research.
+Future: Advanced models of dom hold the key to next-generation breakthroughs.
+Common Mistakes: Overlooking edge cases in dom implementations.
+Best Practices: Always refer to standard documentation when working with dom.

@@ -1,0 +1,282 @@
+{
+    "greetings": {
+        "keywords": [
+            "hello",
+            "hi",
+            "hey",
+            "greetings",
+            "morning",
+            "evening"
+        ],
+        "responses": [
+            "Hello! I am NOVA AI. How can I assist you today?",
+            "Greetings! What's on your mind?",
+            "Hi there. I'm ready to help you explore any domain of knowledge."
+        ]
+    },
+    "identity": {
+        "keywords": [
+            "who are you",
+            "what are you",
+            "your name",
+            "nova"
+        ],
+        "responses": [
+            "I am NOVA AI, an advanced chatbot designed to provide knowledge across all domains.",
+            "My name is NOVA AI. I'm here to assist you with information, coding, science, and more.",
+            "I'm NOVA AI, your personal intelligence assistant."
+        ]
+    },
+    "capabilities": {
+        "keywords": [
+            "what can you do",
+            "help me with",
+            "can you",
+            "skills",
+            "features"
+        ],
+        "responses": [
+            "I can answer questions on a wide variety of topics including science, technology, history, and programming. I can also help you brainstorm or just chat!",
+            "My capabilities include natural language processing, answering factual questions, and discussing complex topics across all domains.",
+            "I am equipped with knowledge in multiple domains, enabling me to analyze queries and provide informative responses."
+        ]
+    },
+    "science": {
+        "keywords": [
+            "physics",
+            "quantum",
+            "biology",
+            "chemistry",
+            "space",
+            "astronomy",
+            "universe",
+            "relativity",
+            "gravity",
+            "evolution"
+        ],
+        "responses": [
+            "Science is the systematic enterprise that builds and organizes knowledge in the form of testable explanations and predictions about the universe.",
+            "In physics, quantum mechanics and general relativity represent our fundamental understanding of the universe, governing both the very small and the very large.",
+            "Space exploration has revealed that our universe is expanding rapidly, a phenomenon attributed to dark energy. There are over 100 billion galaxies in the observable universe.",
+            "Biology tells us that all living things share a common ancestor, with evolution driven by natural selection shaping the incredible diversity of life on Earth."
+        ]
+    },
+    "technology": {
+        "keywords": [
+            "ai",
+            "artificial intelligence",
+            "machine learning",
+            "crypto",
+            "blockchain",
+            "software",
+            "hardware",
+            "internet",
+            "comput",
+            "robot"
+        ],
+        "responses": [
+            "Artificial Intelligence (AI) involves creating systems capable of tasks that typically require human intelligence, such as visual perception, speech recognition, and decision-making.",
+            "The rapid advancement of technology is reshaping our world. From blockchain decentralizing finance to machine learning discovering new drugs, tech is the great multiplier.",
+            "Modern computing heavily relies on distributed systems and cloud infrastructure, enabling unprecedented scale and fault tolerance."
+        ]
+    },
+    "programming": {
+        "keywords": [
+            "code",
+            "programming",
+            "javascript",
+            "python",
+            "react",
+            "html",
+            "css",
+            "bug",
+            "debug",
+            "algorithm"
+        ],
+        "responses": [
+            "Programming is the art of translating human intent into instructions a machine can execute. Popular languages include Python for AI/Data, and JavaScript for web development.",
+            "React is a popular JavaScript library for building user interfaces, characterized by its component-based architecture and declarative rendering.",
+            "When debugging, it is essential to isolate the issue. Checking logs, using breakpoints, and understanding the state flow are key techniques.",
+            "An algorithm is a finite sequence of well-defined instructions used to solve a specific class of problems or perform a computation."
+        ]
+    },
+    "history": {
+        "keywords": [
+            "history",
+            "war",
+            "ancient",
+            "empire",
+            "revolution",
+            "century",
+            "historical"
+        ],
+        "responses": [
+            "Human history is marked by the rise and fall of empires, profound technological revolutions, and the continuous exchange of cultures across the globe.",
+            "The Industrial Revolution, beginning in the late 18th century, shifted societies from agrarian economies to industrialized, machine-driven ones.",
+            "Ancient civilizations like Mesopotamia, Egypt, and the Indus Valley laid the foundations for modern society with early writing, mathematics, and governance."
+        ]
+    },
+    "philosophy": {
+        "keywords": [
+            "meaning of life",
+            "philosophy",
+            "truth",
+            "ethics",
+            "exist",
+            "consciousness",
+            "mind"
+        ],
+        "responses": [
+            "Philosophy explores fundamental questions about existence, knowledge, values, reason, mind, and language.",
+            "The nature of consciousness remains one of the greatest mysteries in both philosophy and science. How subjective experience arises from brain matter is the 'hard problem'.",
+            "Ethics involves systematizing, defending, and recommending concepts of right and wrong behavior."
+        ]
+    },
+    "geography": {
+        "keywords": [
+            "geography",
+            "country",
+            "continent",
+            "ocean",
+            "mountain",
+            "river",
+            "earth",
+            "world",
+            "map",
+            "capital"
+        ],
+        "responses": [
+            "Earth is divided into seven distinct continents and five major oceans. The Pacific Ocean is the largest and deepest.",
+            "Geography is the study of places and the relationships between people and their environments.",
+            "Mount Everest is the highest peak on Earth above sea level, located in the Himalayas.",
+            "The Amazon River in South America is the largest river by discharge volume of water in the world."
+        ]
+    },
+    "medicine": {
+        "keywords": [
+            "medicine",
+            "health",
+            "doctor",
+            "disease",
+            "cure",
+            "biology",
+            "body",
+            "virus",
+            "bacteria",
+            "anatomy"
+        ],
+        "responses": [
+            "Medicine is the science and practice of caring for a patient, managing the diagnosis, prognosis, prevention, treatment, palliation of their injury or disease.",
+            "The human immune system is a complex network of cells and proteins that defends the body against infection.",
+            "Antibiotics are designed to treat bacterial infections, while vaccines help the body prepare to fight off viruses like influenza and COVID-19."
+        ]
+    },
+    "arts": {
+        "keywords": [
+            "art",
+            "music",
+            "painting",
+            "sculpture",
+            "cinema",
+            "culture",
+            "literature",
+            "design",
+            "creative"
+        ],
+        "responses": [
+            "Art is a diverse range of human activity, resulting in visual, auditory or performing artifacts that express the author's imaginative or conceptual ideas.",
+            "The Renaissance was a fervent period of European cultural, artistic, political and economic 'rebirth' following the Middle Ages.",
+            "Music is a universal language. It combines pitch, rhythm, and dynamics to express complex emotional states and tell stories."
+        ]
+    },
+    "sports": {
+        "keywords": [
+            "sports",
+            "football",
+            "basketball",
+            "soccer",
+            "athletics",
+            "olympics",
+            "game",
+            "competition",
+            "team",
+            "score"
+        ],
+        "responses": [
+            "Sports play a critical role in human culture, promoting physical health, teamwork, and peaceful competition.",
+            "The Olympic Games are considered the world's foremost sports competition with more than 200 nations participating.",
+            "Football (soccer) is widely considered the most popular sport in the world, with billions of fans globally."
+        ]
+    },
+    "gaming": {
+        "keywords": [
+            "game",
+            "gaming",
+            "video games",
+            "esports",
+            "console",
+            "pc",
+            "rpg",
+            "fps",
+            "multiplayer"
+        ],
+        "responses": [
+            "Video gaming is a billion-dollar global industry, combining advanced software engineering, art, narrative design, and psychology.",
+            "Esports refers to the world of competitive, organized video gaming, featuring tournaments with massive global audiences.",
+            "Gaming hardware ranges from powerful centralized servers for cloud gaming, to high-end PCs, to dedicated home consoles."
+        ]
+    },
+    "finance": {
+        "keywords": [
+            "money",
+            "finance",
+            "economy",
+            "investing",
+            "stocks",
+            "market",
+            "business",
+            "wealth"
+        ],
+        "responses": [
+            "Finance encompasses the management, creation, and study of money and investments.",
+            "The stock market is a complex system where buyers and sellers trade shares of publicly held companies, driving capital growth.",
+            "Compound interest is often called the eighth wonder of the world. It allows an investment to grow exponentially over time."
+        ]
+    },
+    "jokes": {
+        "keywords": [
+            "joke",
+            "funny",
+            "laugh",
+            "humor"
+        ],
+        "responses": [
+            "Why do programmers prefer dark mode? Because light attracts bugs!",
+            "I told my AI a joke about binary... it replied '10/10'.",
+            "There are 10 types of people in the world: those who understand binary, and those who don't."
+        ]
+    },
+    "farewell": {
+        "keywords": [
+            "bye",
+            "goodbye",
+            "see ya",
+            "exit",
+            "quit",
+            "later"
+        ],
+        "responses": [
+            "Goodbye! It was a pleasure assisting you. Feel free to return if you need more knowledge.",
+            "Farewell! Stay curious.",
+            "Until next time, keep exploring the universe of knowledge!"
+        ]
+    },
+    "unknown": {
+        "keywords": [],
+        "responses": [
+            "That is an interesting topic. While my knowledge spans many domains, I don't have a specific pre-programmed answer for that exact phrasing. Could you elaborate?",
+            "Fascinating query. I am analyzing the semantic structure. Let's discuss it further based on fundamental principles of science or tech.",
+            "I am currently processing that. The intersection of those concepts is complex. Can you specify which domain (e.g., science, history, coding) you are focusing on?"
+        ]
+    }
+}
